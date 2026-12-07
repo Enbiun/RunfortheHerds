@@ -1,0 +1,6 @@
+{
+  "name": "Run for the Herds",
+  "description": "Phase 1 3D equine anatomical reconstruction and clay inspection studio for Run for the Herds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
